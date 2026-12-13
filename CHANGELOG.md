@@ -6,6 +6,24 @@
 
 All notable changes to this project are documented in this file.
 
+## [1.5.7] - 2026-12-13
+
+### Added
+
+- **Playlist download** — when a URL contains a playlist, *List formats* offers the whole playlist or just this video; if a video lacks the chosen format, the closest one is used.
+- **Subtitles only** — download just the subtitles (`.srt`) in the languages you pick, without the video.
+- **Live recording** — videos that are live now go to live recording (when enabled in Settings) instead of hanging; streams that just ended are downloaded in full from the start.
+- **Import media library** — import a `.nvdlib` file from another computer or the iOS app, bringing over sources, collections, playlists and watch progress.
+- **Player: previous / next** — collections, playlists, folders and search results play as a queue, with ⏮ / ⏭ buttons, Shift+N / Shift+P, and auto-play of the next item after a 5-second countdown.
+
+### Fixed
+
+- *List formats* on a playlist page no longer fails with HTTP 502 after a long wait.
+- The window no longer turns black during large batch downloads; you are asked once, at the end, whether to add everything to the media library.
+- Canceling a download, or a timeout, now fully stops the background yt-dlp process.
+- Stream detection no longer picks in-page video ads, and works better on Cloudflare-protected pages, iframe players and multi-source pages.
+- Search on the media library home page and inside playlists works again.
+
 ## [1.5.4] - 2026-10-17
 
 ### Added
