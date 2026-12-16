@@ -6,6 +6,12 @@
 
 All notable changes to this project are documented in this file.
 
+## [1.5.8] - 2026-12-17
+
+### Fixed
+
+- **macOS:** AI subtitle recognition no longer fails with “permission denied” when starting whisper-cli.
+
 ## [1.5.7] - 2026-12-13
 
 ### Added
